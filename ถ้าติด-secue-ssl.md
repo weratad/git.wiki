@@ -1,0 +1,1 @@
+composer config -g secure-http false
